@@ -1,0 +1,77 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "user_input",
+        "type": "Input",
+        "label": "User Query",
+        "nodeCategory": "input",
+        "position": {
+          "x": 100,
+          "y": 200
+        }
+      },
+      {
+        "id": "knowledge_search_agent",
+        "type": "Agent",
+        "label": "Knowledge Search Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69669aa31f8ceefab631328b",
+        "agent_name": "Knowledge Search Agent",
+        "has_knowledge_base": true,
+        "rag_id": "69669a8d6fb72ada27eba13a",
+        "rag_name": "pdfdocumentrepositoryru1x",
+        "position": {
+          "x": 400,
+          "y": 200
+        }
+      },
+      {
+        "id": "response_output",
+        "type": "Output",
+        "label": "Synthesized Answer with Citations",
+        "nodeCategory": "end",
+        "position": {
+          "x": 700,
+          "y": 200
+        }
+      }
+    ],
+    "edges": [
+      {
+        "source": "user_input",
+        "target": "knowledge_search_agent"
+      },
+      {
+        "source": "knowledge_search_agent",
+        "target": "response_output"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "69669aa31f8ceefab631328b",
+      "name": "Knowledge Search Agent",
+      "type": "Single",
+      "description": "Searches uploaded PDF documents to synthesize comprehensive answers across multiple sources, provides inline citations with document names and page numbers, maintains conversation context for follow-up questions",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69669a8d6fb72ada27eba13a",
+      "rag_name": "pdfdocumentrepositoryru1x",
+      "trigger": "Search button on Chat Interface"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "69669a8d6fb72ada27eba13a",
+      "rag_name": "pdfdocumentrepositoryru1x",
+      "collection_name": "pdfdocumentrepositoryru1x",
+      "name": "PDF Document Repository",
+      "description": "Knowledge base for storing and searching uploaded PDF documents with citation tracking",
+      "connected_agents": ["69669aa31f8ceefab631328b"]
+    }
+  ]
+}

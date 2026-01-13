@@ -1,0 +1,33 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69669aa31f8ceefab631328b",
+  "test_message": "What are the key findings about machine learning applications?",
+  "expected_purpose": "research",
+  "timestamp": "2026-01-13T19:19:56.932013",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm unable to provide an answer with citations because there is no relevant document information available in the knowledge base to address the query about key findings in machine learning applications.",
+      "sources": [],
+      "citations": [],
+      "confidence": 0.0,
+      "related_topics": [
+        "machine learning",
+        "ML applications",
+        "data science"
+      ],
+      "follow_up_suggestions": [
+        "Can you upload documents related to machine learning for more specific insights?",
+        "Are you interested in particular application areas such as healthcare, finance, or image analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-12T23:39:52Z",
+      "documents_searched": 0
+    }
+  },
+  "raw_response": "{\n  \"status\": \"error\",\n  \"result\": {\n    \"answer\": \"I'm unable to provide an answer with citations because there is no relevant document information available in the knowledge base to address the query about key findings in machine learning applications.\",\n    \"sources\": [],\n    \"citations\": [],\n    \"confidence\": 0.0,\n    \"related_topics\": [\"machine learning\", \"ML applications\", \"data science\"],\n    \"follow_up_suggestions\": [\n      \"Can you upload documents related to machine learning for more specific insights?\",\n      \"Are you interested in particular application areas such as healthcare, finance, or image analysis?\"\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-12T23:39:52Z\",\n    \"documents_searched\": 0\n  }\n}"
+}

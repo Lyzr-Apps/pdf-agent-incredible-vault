@@ -1,0 +1,80 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "69669aa31f8ceefab631328b",
+  "agent_purpose": "research",
+  "description": "Returns comprehensive answers from PDF documents with inline citations, source tracking, and follow-up suggestions",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "citations": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "string"
+      ],
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "documents_searched": "number"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm unable to provide an answer with citations because there is no relevant document information available in the knowledge base to address the query about key findings in machine learning applications.",
+      "sources": [],
+      "citations": [],
+      "confidence": 0.0,
+      "related_topics": [
+        "machine learning",
+        "ML applications",
+        "data science"
+      ],
+      "follow_up_suggestions": [
+        "Can you upload documents related to machine learning for more specific insights?",
+        "Are you interested in particular application areas such as healthcare, finance, or image analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-12T23:39:52Z",
+      "documents_searched": 0
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-01-13T19:19:56.932880",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "answer": "I'm unable to provide an answer with citations because there is no relevant document information available in the knowledge base to address the query about key findings in machine learning applications.",
+      "sources": [],
+      "citations": [],
+      "confidence": 0.0,
+      "related_topics": [
+        "machine learning",
+        "ML applications",
+        "data science"
+      ],
+      "follow_up_suggestions": [
+        "Can you upload documents related to machine learning for more specific insights?",
+        "Are you interested in particular application areas such as healthcare, finance, or image analysis?"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-12T23:39:52Z",
+      "documents_searched": 0
+    }
+  },
+  "test_passed": true
+}
